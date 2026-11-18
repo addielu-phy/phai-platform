@@ -1450,6 +1450,41 @@ window.PHAI_RESOURCES = [
       "生活應用",
       "分享錄影"
     ]
+  },
+  {
+    "id": "PHAI-0040",
+    "status": "已公開",
+    "title": "AI x GAS 系統，讓Google App Script做你的後台管理班級事務",
+    "summary": "吳易哲老師示範用 AI 寫 Google Apps Script，把 Google 表單、試算表變成管理班級事務的後台",
+    "description": "11/18 第二十五場分享錄影：吳易哲老師（陽明高中）分享「AI x GAS 系統，讓Google App Script做你的後台管理班級事務」，以 AI 協助撰寫 Google Apps Script，串接 Google 表單與試算表處理班級事務，並現場示範用 Google 表單收集學生填寫、自動產生可列印的班級座位表。",
+    "author_display": "吳易哲",
+    "author_visibility": "可公開",
+    "resource_type": [
+      "錄影／教學示範"
+    ],
+    "physics_topic": [
+      "AI 工具應用"
+    ],
+    "ai_tools": [
+      "AI Agent",
+      "Google Apps Script"
+    ],
+    "audience": [
+      "教師備課",
+      "班級經營",
+      "社群共學"
+    ],
+    "url": "https://drive.google.com/file/d/13gLMitR5bQRUNaus0hpIgOfnRUd-KfIB/view",
+    "license_scope": "公開 Google Drive 分享錄影",
+    "privacy_note": "公開分享錄影；引用時請保留講者與 PhAI 共學圈來源",
+    "source_event": "11/18 第二十五場分享",
+    "tags": [
+      "Google Apps Script",
+      "GAS",
+      "班級經營",
+      "座位表",
+      "分享錄影"
+    ]
   }
 ];
 
@@ -1646,5 +1681,13 @@ window.PHAI_SESSIONS = [
     "title": "從生活到教學，AI到底該不該訂閱？",
     "speaker": "陳偉昌",
     "resource_id": "PHAI-0036"
+  },
+  {
+    "no": 25,
+    "date": "2026-11-18",
+    "label": "11/18",
+    "title": "AI x GAS 系統，讓Google App Script做你的後台管理班級事務",
+    "speaker": "吳易哲",
+    "resource_id": "PHAI-0040"
   }
 ];
