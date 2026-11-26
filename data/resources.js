@@ -1518,6 +1518,44 @@ window.PHAI_RESOURCES = [
       "AI Agent",
       "分享錄影"
     ]
+  },
+  {
+    "id": "PHAI-0042",
+    "status": "已公開",
+    "title": "利用AI把教學活動變成有趣的小遊戲（分享簡報）",
+    "summary": "白家瑞老師 11/25 分享簡報，談如何把課堂教學活動遊戲化，並用 AI 製作小遊戲",
+    "description": "11/25 第二十六場「利用AI把教學活動變成有趣的小遊戲」的分享簡報。白家瑞老師（和平高中）分享教學活動遊戲化的經驗與設計原則，並示範以 Claude、Codex、Gemini 等 AI 工具製作課堂小遊戲；內容包含水波槽、單狹縫、繩波駐波、學測複習與實驗探究等課堂案例。",
+    "author_display": "白家瑞",
+    "author_visibility": "可公開",
+    "resource_type": [
+      "教材／講義／簡報",
+      "遊戲化學習"
+    ],
+    "physics_topic": [
+      "AI 工具應用"
+    ],
+    "ai_tools": [
+      "Claude",
+      "Codex",
+      "Gemini"
+    ],
+    "audience": [
+      "教師備課",
+      "課堂活動",
+      "社群共學"
+    ],
+    "url": "https://drive.google.com/file/d/1foLtvfX1_eVPHvW7TEWQzb5rZrXnhVoB/view",
+    "license_scope": "公開 Google Drive 分享簡報",
+    "privacy_note": "公開分享簡報；引用時請保留講者與 PhAI 共學圈來源",
+    "source_event": "11/25 第二十六場分享",
+    "tags": [
+      "簡報",
+      "教學遊戲",
+      "遊戲化",
+      "AIPCK",
+      "Claude",
+      "Codex"
+    ]
   }
 ];
 
