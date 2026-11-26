@@ -1485,6 +1485,39 @@ window.PHAI_RESOURCES = [
       "座位表",
       "分享錄影"
     ]
+  },
+  {
+    "id": "PHAI-0041",
+    "status": "已公開",
+    "title": "利用AI把教學活動變成有趣的小遊戲",
+    "summary": "白家瑞老師分享如何利用 AI 把課堂教學活動做成學生能玩的小遊戲",
+    "description": "11/25 第二十六場分享錄影：白家瑞老師（和平高中）分享「利用AI把教學活動變成有趣的小遊戲」，示範把課堂教學活動做成學生可以操作、遊玩的遊戲，並與現場老師討論呈現形式（網頁或 App）與操作方式。",
+    "author_display": "白家瑞",
+    "author_visibility": "可公開",
+    "resource_type": [
+      "錄影／教學示範"
+    ],
+    "physics_topic": [
+      "AI 工具應用"
+    ],
+    "ai_tools": [
+      "AI Agent"
+    ],
+    "audience": [
+      "教師備課",
+      "課堂活動",
+      "社群共學"
+    ],
+    "url": "https://drive.google.com/file/d/14GMhIe8xC7snQ81pEvQ0TR52g4fv9bQW/view",
+    "license_scope": "公開 Google Drive 分享錄影",
+    "privacy_note": "公開分享錄影；引用時請保留講者與 PhAI 共學圈來源",
+    "source_event": "11/25 第二十六場分享",
+    "tags": [
+      "教學遊戲",
+      "遊戲化",
+      "AI Agent",
+      "分享錄影"
+    ]
   }
 ];
 
@@ -1689,5 +1722,13 @@ window.PHAI_SESSIONS = [
     "title": "AI x GAS 系統，讓Google App Script做你的後台管理班級事務",
     "speaker": "吳易哲",
     "resource_id": "PHAI-0040"
+  },
+  {
+    "no": 26,
+    "date": "2026-11-25",
+    "label": "11/25",
+    "title": "利用AI把教學活動變成有趣的小遊戲",
+    "speaker": "白家瑞",
+    "resource_id": "PHAI-0041"
   }
 ];
