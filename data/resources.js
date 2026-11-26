@@ -1556,6 +1556,104 @@ window.PHAI_RESOURCES = [
       "Claude",
       "Codex"
     ]
+  },
+  {
+    "id": "PHAI-0043",
+    "status": "已公開",
+    "title": "聊天室紀錄（11/11 AI到底該不該訂閱）",
+    "summary": "陳偉昌老師分享時在 Meet 聊天室貼出的學生連線課堂網站",
+    "description": "11/11 第二十四場分享的 Google Meet 聊天室紀錄。內含陳偉昌老師提供、讓學生連線參與的 AI 互動課堂網站（awei-classroom-student.ouster31.chatgpt.site），以及現場老師的回饋與音訊狀況討論。",
+    "author_display": "陳偉昌",
+    "author_visibility": "可公開",
+    "resource_type": [
+      "分享紀錄"
+    ],
+    "physics_topic": [
+      "AI 工具應用"
+    ],
+    "ai_tools": [
+      "ChatGPT"
+    ],
+    "audience": [
+      "教師備課",
+      "課堂教學",
+      "社群共學"
+    ],
+    "url": "https://drive.google.com/file/d/1Gr8NTt5OFKW-VZbJDjW28jcOBELqCfAv/view",
+    "license_scope": "Google Drive 分享文字檔",
+    "privacy_note": "Meet 聊天室紀錄；引用時請保留講者與 PhAI 共學圈來源",
+    "source_event": "11/11 第二十四場分享",
+    "tags": [
+      "AI 訂閱",
+      "課堂網站",
+      "聊天室紀錄"
+    ]
+  },
+  {
+    "id": "PHAI-0044",
+    "status": "已公開",
+    "title": "聊天室紀錄（11/18 AI x GAS 班級事務）",
+    "summary": "吳易哲老師分享時在 Meet 聊天室貼出的研習資料夾、座位表示範與 Google Apps Script 程式碼",
+    "description": "11/18 第二十五場分享的 Google Meet 聊天室紀錄。內含吳易哲老師提供的今日研習資料（Google Drive 資料夾）、座位表示範網頁（seann7891.github.io/tools/seating-chart-demo/）、現場練習用的 Google 表單，以及一份可直接改用的「座位表（Google 表單版）」Apps Script：學生用表單填座位、幹部與小老師，程式會整理成可列印的座位表工作表。另有 Jane Street agent_skills 的 GitHub 連結，以及以中文觸發詞「烤我」「教會我」安裝 Skill 的說明。轉錄稿裡貼出的程式碼在末尾被截斷。",
+    "author_display": "吳易哲",
+    "author_visibility": "可公開",
+    "resource_type": [
+      "分享紀錄"
+    ],
+    "physics_topic": [
+      "AI 工具應用"
+    ],
+    "ai_tools": [
+      "Google Apps Script",
+      "AI Agent"
+    ],
+    "audience": [
+      "教師備課",
+      "班級經營",
+      "社群共學"
+    ],
+    "url": "https://drive.google.com/file/d/1nd2zf11_1hZLVX9V2xjvT647ngnb9PIY/view",
+    "license_scope": "Google Drive 分享文字檔",
+    "privacy_note": "Meet 聊天室紀錄；引用時請保留講者與 PhAI 共學圈來源",
+    "source_event": "11/18 第二十五場分享",
+    "tags": [
+      "Google Apps Script",
+      "GAS",
+      "座位表",
+      "聊天室紀錄"
+    ]
+  },
+  {
+    "id": "PHAI-0045",
+    "status": "已公開",
+    "title": "聊天室紀錄（11/25 利用AI把教學活動變成有趣的小遊戲）",
+    "summary": "白家瑞老師分享時，現場老師在 Meet 聊天室貼出的示範網頁連結，以及關於呈現形式與操作方式的提問",
+    "description": "11/25 第二十六場分享的 Google Meet 聊天室紀錄。內含現場老師貼出的示範網頁（https://papaya-cypress-slate.pagey.site/、https://opal-crest-jungle.pagey.site/#today），以及黃信雄老師詢問作品是做成 App 還是網頁版、盧政良老師詢問是否用按鍵控制等討論。",
+    "author_display": "白家瑞",
+    "author_visibility": "可公開",
+    "resource_type": [
+      "分享紀錄"
+    ],
+    "physics_topic": [
+      "AI 工具應用"
+    ],
+    "ai_tools": [
+      "AI Agent"
+    ],
+    "audience": [
+      "教師備課",
+      "課堂活動",
+      "社群共學"
+    ],
+    "url": "https://drive.google.com/file/d/1ZiOVYgWtkMeMjq0b3GMnCzlUXv8d3T16/view",
+    "license_scope": "Google Drive 分享文字檔",
+    "privacy_note": "Meet 聊天室紀錄；引用時請保留講者與 PhAI 共學圈來源",
+    "source_event": "11/25 第二十六場分享",
+    "tags": [
+      "教學遊戲",
+      "遊戲化",
+      "聊天室紀錄"
+    ]
   }
 ];
 
