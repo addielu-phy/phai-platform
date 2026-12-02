@@ -1654,6 +1654,107 @@ window.PHAI_RESOURCES = [
       "遊戲化",
       "聊天室紀錄"
     ]
+  },
+  {
+    "id": "PHAI-0046",
+    "status": "已公開",
+    "title": "重補修製作教學遊戲",
+    "summary": "蔡明勳（小威）老師分享如何用 AI 為重補修課程製作教學遊戲",
+    "description": "12/2 第二十七場分享錄影：蔡明勳老師（小威，南崁高中）分享「重補修製作教學遊戲」，示範用 AI 為重補修課程製作物理教學遊戲；現場老師回饋設計很有系統、「特效都是物理」，聊天室中並分享了把 AI 生成的角色分鏡圖轉成動畫的 Sprite Animator 工具。",
+    "author_display": "蔡明勳（小威）／南崁高中",
+    "author_visibility": "可公開",
+    "resource_type": [
+      "錄影／教學示範"
+    ],
+    "physics_topic": [
+      "AI 工具應用"
+    ],
+    "ai_tools": [
+      "AI Agent"
+    ],
+    "audience": [
+      "教師備課",
+      "課堂活動",
+      "社群共學"
+    ],
+    "url": "https://drive.google.com/file/d/1woUjE5Rzq3e5Jyki8B672CHNYsWoV71J/view",
+    "license_scope": "公開 Google Drive 分享錄影",
+    "privacy_note": "公開分享錄影；引用時請保留講者與 PhAI 共學圈來源",
+    "source_event": "12/2 第二十七場分享",
+    "tags": [
+      "重補修",
+      "教學遊戲",
+      "遊戲化",
+      "分享錄影"
+    ]
+  },
+  {
+    "id": "PHAI-0047",
+    "status": "已公開",
+    "title": "聊天室紀錄（12/2 重補修製作教學遊戲）",
+    "summary": "蔡明勳（小威）老師分享時的 Meet 聊天室討論，以及老師貼出的 Sprite Animator 工具連結",
+    "description": "12/2 第二十七場分享的 Google Meet 聊天室紀錄。內含開場時小威老師電腦重置稍候、筱嬿老師提到「桌遊教具包」、現場老師稱讚遊戲設計用心、完整度高、有梗、「特效都是物理」且設計很有系統；盧政良老師詢問是否以 Claude 控制 Codex；中途小威老師聲音一度斷線；以及小威老師貼出的工具連結 Sprite Animator（https://physmaker.tw/programming/tools/sprite-animator/）。",
+    "author_display": "蔡明勳（小威）／南崁高中",
+    "author_visibility": "可公開",
+    "resource_type": [
+      "分享紀錄"
+    ],
+    "physics_topic": [
+      "AI 工具應用"
+    ],
+    "ai_tools": [
+      "Claude",
+      "Codex"
+    ],
+    "audience": [
+      "教師備課",
+      "課堂活動",
+      "社群共學"
+    ],
+    "url": "https://drive.google.com/file/d/1GFoj2vlwKn0SeNBBrjAxyYxsVBkia26w/view",
+    "license_scope": "Google Drive 分享文字檔",
+    "privacy_note": "Meet 聊天室紀錄；引用時請保留講者與 PhAI 共學圈來源",
+    "source_event": "12/2 第二十七場分享",
+    "tags": [
+      "重補修",
+      "教學遊戲",
+      "聊天室紀錄"
+    ]
+  },
+  {
+    "id": "PHAI-0048",
+    "status": "已公開",
+    "title": "AI 分鏡圖轉動畫（Sprite Animator）",
+    "summary": "把 AI 生成的角色分鏡圖切格、自動去背，再串成會動的 GIF 或 APNG 動畫",
+    "description": "蔡明勳（小威）老師在 PhysMaker 網站提供的線上工具 Sprite Animator：把 AI 生成的角色分鏡圖切成一格一格、自動去背，再串成會動的 GIF 或 APNG 動畫，可用於製作教學遊戲的角色動畫。為 12/2 第二十七場分享「重補修製作教學遊戲」中於聊天室分享的延伸工具。",
+    "author_display": "蔡明勳（小威）／南崁高中",
+    "author_visibility": "可公開",
+    "resource_type": [
+      "模擬／互動教材"
+    ],
+    "physics_topic": [
+      "跨領域"
+    ],
+    "ai_tools": [
+      "Web App",
+      "HTML",
+      "遊戲化"
+    ],
+    "audience": [
+      "教師備課",
+      "教師教學"
+    ],
+    "url": "https://physmaker.tw/programming/tools/sprite-animator/",
+    "license_scope": "公開網站資源",
+    "privacy_note": "公開網站工具；引用時請保留作者與來源連結",
+    "source_event": "12/2 第二十七場分享",
+    "tags": [
+      "Sprite Animator",
+      "分鏡圖",
+      "動畫",
+      "教學遊戲",
+      "PhysMaker"
+    ]
   }
 ];
 
@@ -1866,5 +1967,13 @@ window.PHAI_SESSIONS = [
     "title": "利用AI把教學活動變成有趣的小遊戲",
     "speaker": "白家瑞",
     "resource_id": "PHAI-0041"
+  },
+  {
+    "no": 27,
+    "date": "2026-12-02",
+    "label": "12/2",
+    "title": "重補修製作教學遊戲",
+    "speaker": "蔡明勳（小威）／南崁高中",
+    "resource_id": "PHAI-0046"
   }
 ];
