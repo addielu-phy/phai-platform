@@ -1786,6 +1786,108 @@ window.PHAI_RESOURCES = [
       "教學遊戲",
       "PhysMaker"
     ]
+  },
+  {
+    "id": "PHAI-0050",
+    "status": "已公開",
+    "author_display": "江長屹",
+    "author_visibility": "可公開",
+    "physics_topic": [
+      "AI 工具應用"
+    ],
+    "audience": [
+      "教師備課",
+      "課堂活動",
+      "社群共學"
+    ],
+    "title": "從 phyphox 發想到 Phylab：用 AI 打造手機感測實驗",
+    "summary": "江長屹老師示範用 AI（Codex、Claude）打造手機感測實驗網頁 Phylab：手機當感測器、電腦即時接收並分析資料",
+    "description": "12/9 第二十八場分享錄影：江長屹老師分享「從 phyphox 發想到 Phylab：用 AI 打造手機感測實驗」，以自製的 Phylab 為例，示範用 AI 一步步生成手機加速度觀察器（手機與電腦以 PeerJS 配對、即時顯示 x、y、z 加速度）與以手機感測當搖桿的 2D 賽車小遊戲；現場老師討論比 phyphox 更客製化、可用於課堂討論，並延伸聊到手機遊戲與外接感測器。",
+    "resource_type": [
+      "錄影／教學示範"
+    ],
+    "ai_tools": [
+      "Codex",
+      "Claude",
+      "Web App"
+    ],
+    "url": "https://drive.google.com/file/d/14YVZLzMg-dMyjLqdFTwKm8QcpTGEULzD/view",
+    "license_scope": "公開 Google Drive 分享錄影",
+    "privacy_note": "公開分享錄影；引用時請保留講者與 PhAI 共學圈來源",
+    "source_event": "12/9 第二十八場分享",
+    "tags": [
+      "Phylab",
+      "phyphox",
+      "手機感測",
+      "分享錄影"
+    ]
+  },
+  {
+    "id": "PHAI-0051",
+    "status": "已公開",
+    "author_display": "江長屹",
+    "author_visibility": "可公開",
+    "physics_topic": [
+      "AI 工具應用"
+    ],
+    "audience": [
+      "教師備課",
+      "課堂活動",
+      "社群共學"
+    ],
+    "title": "聊天室紀錄（12/9 從 phyphox 發想到 Phylab：用 AI 打造手機感測實驗）",
+    "summary": "江長屹老師分享時貼出的 AI 提示詞與 Phylab 網頁連結，以及現場老師的討論",
+    "description": "12/9 第二十八場分享的 Google Meet 聊天室紀錄。內含江長屹老師貼出的兩段給 AI 的完整提示詞（單檔「手機加速度觀察器」，以 PeerJS 配對、顯示 x/y/z 與合量；以及單檔 2D 俯視賽車小遊戲，方向操作統一走 input.steer），Phylab 示範網頁（changyi123456.github.io/phone-physics-lab）與另一個 swing-motion-lab 示範連結；現場老師討論比 phyphox 更客製化、手機遊戲與外接感測器，並分享法國超市遭駭的新聞連結。",
+    "resource_type": [
+      "分享紀錄"
+    ],
+    "ai_tools": [
+      "Codex",
+      "Claude"
+    ],
+    "url": "https://drive.google.com/file/d/15Y_EGk5u9Td1kwo3E0h9y5wRSM-Z8wtf/view",
+    "license_scope": "Google Drive 分享文字檔",
+    "privacy_note": "Meet 聊天室紀錄；引用時請保留講者與 PhAI 共學圈來源",
+    "source_event": "12/9 第二十八場分享",
+    "tags": [
+      "Phylab",
+      "手機感測",
+      "聊天室紀錄"
+    ]
+  },
+  {
+    "id": "PHAI-0052",
+    "status": "已公開",
+    "author_display": "江長屹",
+    "author_visibility": "可公開",
+    "physics_topic": [
+      "AI 工具應用"
+    ],
+    "audience": [
+      "教師備課",
+      "教師教學"
+    ],
+    "title": "Phylab 手機物理實驗室（手機感測示範網頁）",
+    "summary": "江長屹老師用 AI 製作的手機感測物理實驗網頁，手機端量測、電腦端即時觀察",
+    "description": "江長屹老師在 12/9 第二十八場分享「從 phyphox 發想到 Phylab：用 AI 打造手機感測實驗」中於聊天室分享的 Phylab 示範網頁，可用手機感測器取得資料並在電腦端觀察。",
+    "resource_type": [
+      "模擬／互動教材"
+    ],
+    "ai_tools": [
+      "Web App",
+      "HTML",
+      "Codex",
+      "Claude"
+    ],
+    "url": "https://changyi123456.github.io/phone-physics-lab/?lang=zh&theme=light",
+    "license_scope": "公開網頁",
+    "privacy_note": "講者公開網站；引用時請保留講者與 PhAI 共學圈來源",
+    "source_event": "12/9 第二十八場分享",
+    "tags": [
+      "Phylab",
+      "手機感測",
+      "phyphox"
+    ]
   }
 ];
 
@@ -2006,5 +2108,13 @@ window.PHAI_SESSIONS = [
     "title": "從遊戲融入教學到 AI 自造教材：物理教師的十年探索",
     "speaker": "蔡明勳（小威）／南崁高中",
     "resource_id": "PHAI-0046"
+  },
+  {
+    "no": 28,
+    "date": "2026-12-09",
+    "label": "12/9",
+    "title": "從 phyphox 發想到 Phylab：用 AI 打造手機感測實驗",
+    "speaker": "江長屹",
+    "resource_id": "PHAI-0050"
   }
 ];
