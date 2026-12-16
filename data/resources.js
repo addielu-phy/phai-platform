@@ -1888,6 +1888,72 @@ window.PHAI_RESOURCES = [
       "手機感測",
       "phyphox"
     ]
+  },
+  {
+    "id": "PHAI-0053",
+    "status": "已公開",
+    "author_display": "盧政良",
+    "author_visibility": "可公開",
+    "physics_topic": [
+      "AI 工具應用"
+    ],
+    "audience": [
+      "教師備課",
+      "教師教學",
+      "社群共學"
+    ],
+    "title": "Grok Bot 的日常使用與教學應用：一位物理老師的 55 個 AI 助手",
+    "summary": "盧政良老師分享如何用 Grok Bot 建立多個專責 AI 助手，處理備課、教學進度、計畫申請與社群事務",
+    "description": "12/16 第二十九場分享錄影：盧政良老師分享「Grok Bot 的日常使用與教學應用：一位物理老師的 55 個 AI 助手」，介紹用 Grok Bot 依工作分工建立多個專責助手、在教學與行政上的日常用法；問答時段現場老師詢問如何串接 LINE、與 OpenClaw、Hermes 等代理工具的比較、下課後如何讓 AI 記錄教學進度，並討論提供個人資料給 AI 的隱私風險。",
+    "resource_type": [
+      "錄影／教學示範"
+    ],
+    "ai_tools": [
+      "Grok Bot",
+      "AI 代理"
+    ],
+    "url": "https://drive.google.com/file/d/1umI5-CW2DE3pMpCkWtYRL858P65_5cBs/view",
+    "license_scope": "公開 Google Drive 分享錄影",
+    "privacy_note": "公開分享錄影；引用時請保留講者與 PhAI 共學圈來源",
+    "source_event": "12/16 第二十九場分享",
+    "tags": [
+      "Grok Bot",
+      "AI 助手",
+      "AI 代理",
+      "分享錄影"
+    ]
+  },
+  {
+    "id": "PHAI-0054",
+    "status": "已公開",
+    "author_display": "盧政良",
+    "author_visibility": "可公開",
+    "physics_topic": [
+      "AI 工具應用"
+    ],
+    "audience": [
+      "教師備課",
+      "教師教學",
+      "社群共學"
+    ],
+    "title": "聊天室紀錄（12/16 Grok Bot 的日常使用與教學應用）",
+    "summary": "12/16 分享時現場老師的提問與回饋：串接 LINE、與 OpenClaw／Hermes 的比較、記錄教學進度、AI 隱私疑慮",
+    "description": "12/16 第二十九場分享的 Google Meet 聊天室紀錄。內含開場的現場投票回覆；問答時段老師提問：想知道怎麼串接 LINE、是否在手機上使用、用過 OpenClaw 和 Hermes 後為何改用 Grok Bot、下課後是自行讓 Grok 記錄教學進度還是由它主動詢問；有老師提醒 MUSE 近期的個資問題、不宜提供太多資料給 AI；趙晉鴻老師分享自己的用法：備課資料整理、錄下上課內容把教學邏輯變成教材、以個別化小老師協助學生解決上課不懂之處。",
+    "resource_type": [
+      "分享紀錄"
+    ],
+    "ai_tools": [
+      "Grok Bot"
+    ],
+    "url": "https://drive.google.com/file/d/12g61LZIeLyVdhW5l5Xeo7_hmeQJiOmCa/view",
+    "license_scope": "Google Drive 分享文字檔",
+    "privacy_note": "Meet 聊天室紀錄；引用時請保留講者與 PhAI 共學圈來源",
+    "source_event": "12/16 第二十九場分享",
+    "tags": [
+      "Grok Bot",
+      "AI 助手",
+      "聊天室紀錄"
+    ]
   }
 ];
 
@@ -2116,5 +2182,13 @@ window.PHAI_SESSIONS = [
     "title": "從 phyphox 發想到 Phylab：用 AI 打造手機感測實驗",
     "speaker": "江長屹",
     "resource_id": "PHAI-0050"
+  },
+  {
+    "no": 29,
+    "date": "2026-12-16",
+    "label": "12/16",
+    "title": "Grok Bot 的日常使用與教學應用：一位物理老師的 55 個 AI 助手",
+    "speaker": "盧政良",
+    "resource_id": "PHAI-0053"
   }
 ];
