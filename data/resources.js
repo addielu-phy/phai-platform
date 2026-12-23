@@ -1954,6 +1954,144 @@ window.PHAI_RESOURCES = [
       "AI 助手",
       "聊天室紀錄"
     ]
+  },
+  {
+    "id": "PHAI-0055",
+    "status": "已公開",
+    "author_display": "趙晉鴻",
+    "author_visibility": "可公開",
+    "physics_topic": [
+      "AI 工具應用",
+      "命題與評量"
+    ],
+    "audience": [
+      "教師備課",
+      "教師教學",
+      "課堂活動",
+      "社群共學"
+    ],
+    "title": "GAS在課堂問答應用-以素養導向都卜勒為例",
+    "summary": "趙晉鴻老師以素養導向都卜勒效應為例，示範用 Google Apps Script（GAS）打造課堂互動問答應用並提供實作資料",
+    "description": "12/23 第三十場分享錄影：趙晉鴻老師分享「GAS在課堂問答應用-以素養導向都卜勒為例」，示範以 Google Apps Script 結合都卜勒・水波實驗互動網頁進行課堂問答與素養導向教學，並提供研習工作坊實作資料供老師下載演練；現場老師肯定互動性強，也交流了 GAS 每日讀寫配額上限的實務經驗。",
+    "resource_type": [
+      "錄影／教學示範"
+    ],
+    "ai_tools": [
+      "Google Apps Script",
+      "Web App"
+    ],
+    "url": "https://drive.google.com/file/d/14BI0yI_xhQnPbEF5hpkjMQnjyYgIFIyj/view",
+    "license_scope": "公開 Google Drive 分享錄影",
+    "privacy_note": "公開分享錄影；引用時請保留講者與 PhAI 共學圈來源",
+    "source_event": "12/23 第三十場分享",
+    "tags": [
+      "GAS",
+      "Google Apps Script",
+      "課堂問答",
+      "都卜勒效應",
+      "分享錄影"
+    ]
+  },
+  {
+    "id": "PHAI-0056",
+    "status": "已公開",
+    "author_display": "趙晉鴻",
+    "author_visibility": "可公開",
+    "physics_topic": [
+      "AI 工具應用",
+      "命題與評量"
+    ],
+    "audience": [
+      "教師備課",
+      "教師教學",
+      "課堂活動",
+      "社群共學"
+    ],
+    "title": "聊天室紀錄（12/23 GAS在課堂問答應用-以素養導向都卜勒為例）",
+    "summary": "趙晉鴻老師貼出的都卜勒互動網頁與 GAS 實作資料夾連結，以及現場老師關於 GAS 每日配額上限的補充討論",
+    "description": "12/23 第三十場分享的 Google Meet 聊天室紀錄。內含趙晉鴻老師貼出的「都卜勒・水波實驗」互動網頁（arpowchao.github.io/apps/doppler/index.html）與「GAS應用研習工作坊」實作資料下載資料夾連結；參與老師回饋互動性強、期待再來分享；小威老師提醒 GAS 有每日配額上限、太頻繁讀寫會觸頂，高中部黃信雄老師也分享曾因 AI 太頻繁讀寫遇過上限，並貼出 Google Apps Script 配額官方說明文件（developers.google.com/apps-script/guides/services/quotas?hl=zh-tw）。",
+    "resource_type": [
+      "分享紀錄"
+    ],
+    "ai_tools": [
+      "Google Apps Script"
+    ],
+    "url": "https://drive.google.com/file/d/11d3ChWh4_PcD5EVKabWVLEg006msjc4b/view",
+    "license_scope": "Google Drive 分享文字檔",
+    "privacy_note": "Meet 聊天室紀錄；引用時請保留講者與 PhAI 共學圈來源",
+    "source_event": "12/23 第三十場分享",
+    "tags": [
+      "GAS",
+      "都卜勒效應",
+      "聊天室紀錄"
+    ]
+  },
+  {
+    "id": "PHAI-0057",
+    "status": "已公開",
+    "author_display": "趙晉鴻",
+    "author_visibility": "可公開",
+    "physics_topic": [
+      "AI 工具應用",
+      "命題與評量"
+    ],
+    "audience": [
+      "教師備課",
+      "教師教學",
+      "課堂活動"
+    ],
+    "title": "都卜勒・水波實驗（12/23 課堂示範互動網頁）",
+    "summary": "趙晉鴻老師在 12/23 分享中示範的都卜勒效應與水波實驗互動網頁（Physics Lab）",
+    "description": "趙晉鴻老師在 12/23 第三十場分享「GAS在課堂問答應用-以素養導向都卜勒為例」中於聊天室分享的互動示範網頁「都卜勒・水波實驗 | Physics Lab」，可供物理課堂示範與搭配素養導向問答使用。",
+    "resource_type": [
+      "模擬／互動教材"
+    ],
+    "ai_tools": [
+      "Web App",
+      "HTML"
+    ],
+    "url": "https://arpowchao.github.io/apps/doppler/index.html",
+    "license_scope": "公開網頁",
+    "privacy_note": "講者公開網站；引用時請保留講者與 PhAI 共學圈來源",
+    "source_event": "12/23 第三十場分享",
+    "tags": [
+      "都卜勒效應",
+      "水波實驗",
+      "互動網頁"
+    ]
+  },
+  {
+    "id": "PHAI-0058",
+    "status": "已公開",
+    "author_display": "趙晉鴻",
+    "author_visibility": "可公開",
+    "physics_topic": [
+      "AI 工具應用",
+      "命題與評量"
+    ],
+    "audience": [
+      "教師備課",
+      "教師教學",
+      "社群共學"
+    ],
+    "title": "GAS 實作資料夾（12/23 研習工作坊下載）",
+    "summary": "趙晉鴻老師於 12/23 分享提供的「GAS應用研習工作坊」實作資料 Google Drive 資料夾",
+    "description": "趙晉鴻老師在 12/23 第三十場分享「GAS在課堂問答應用-以素養導向都卜勒為例」中於聊天室分享的實作資料下載資料夾（GAS應用研習工作坊），供老師下載跟著演練 GAS 課堂問答應用。",
+    "resource_type": [
+      "教材／講義／簡報"
+    ],
+    "ai_tools": [
+      "Google Apps Script"
+    ],
+    "url": "https://drive.google.com/drive/folders/1mRJGBCVrkXS9epYnzpucmpj_bzConoO5?usp=sharing",
+    "license_scope": "公開 Google Drive 資料夾",
+    "privacy_note": "講者公開實作資料；引用時請保留講者與 PhAI 共學圈來源",
+    "source_event": "12/23 第三十場分享",
+    "tags": [
+      "GAS",
+      "Google Apps Script",
+      "實作資料"
+    ]
   }
 ];
 
@@ -2190,5 +2328,13 @@ window.PHAI_SESSIONS = [
     "title": "Grok Bot 的日常使用與教學應用：一位物理老師的 55 個 AI 助手",
     "speaker": "盧政良",
     "resource_id": "PHAI-0053"
+  },
+  {
+    "no": 30,
+    "date": "2026-12-23",
+    "label": "12/23",
+    "title": "GAS在課堂問答應用-以素養導向都卜勒為例",
+    "speaker": "趙晉鴻",
+    "resource_id": "PHAI-0055"
   }
 ];
