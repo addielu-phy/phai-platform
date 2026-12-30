@@ -2092,6 +2092,74 @@ window.PHAI_RESOURCES = [
       "Google Apps Script",
       "實作資料"
     ]
+  },
+  {
+    "id": "PHAI-0059",
+    "status": "已公開",
+    "author_display": "蕭妤真",
+    "author_visibility": "可公開",
+    "physics_topic": [
+      "AI 工具應用"
+    ],
+    "audience": [
+      "教師備課",
+      "教師教學",
+      "課堂活動",
+      "社群共學"
+    ],
+    "title": "AI連線實體的工具應用",
+    "summary": "蕭妤真老師分享如何讓 AI 連結實體世界，示範肢體動作偵測的互動遊戲與多個 AI 一起討論的聊天室等應用",
+    "description": "12/30 第三十一場分享錄影：蕭妤真老師分享「AI連線實體的工具應用」，示範讓 AI 工具連結鏡頭、肢體動作等實體情境做成互動遊戲，以及把多個 AI agent 拉進同一個聊天室討論的做法；現場老師交流了動作校正、可用於體育班或物理尺度單元等延伸想法，也討論了 CLI 工具需要付費訂閱等實務經驗。",
+    "resource_type": [
+      "錄影／教學示範"
+    ],
+    "ai_tools": [
+      "AI Agent",
+      "Web App"
+    ],
+    "url": "https://drive.google.com/file/d/1KMkpm7uV-6TvfCcOt4uTHdknhorwOBIs/view",
+    "license_scope": "公開 Google Drive 分享錄影",
+    "privacy_note": "公開分享錄影；引用時請保留講者與 PhAI 共學圈來源",
+    "source_event": "12/30 第三十一場分享",
+    "tags": [
+      "AI連線實體",
+      "互動遊戲",
+      "多 AI agent",
+      "分享錄影"
+    ]
+  },
+  {
+    "id": "PHAI-0060",
+    "status": "已公開",
+    "author_display": "蕭妤真",
+    "author_visibility": "可公開",
+    "physics_topic": [
+      "AI 工具應用"
+    ],
+    "audience": [
+      "教師備課",
+      "教師教學",
+      "課堂活動",
+      "社群共學"
+    ],
+    "title": "聊天室紀錄（12/30 AI連線實體的工具應用）",
+    "summary": "現場老師對動作互動遊戲與多 AI 聊天室的提問與延伸討論，含 Powers of Ten 科教影片連結",
+    "description": "12/30 第三十一場分享的 Google Meet 聊天室紀錄。老師們討論動作互動遊戲可用於體育班動作、像跳舞機一樣玩，小威老師建議校正時讓遊戲暫停；江長屹老師提到曾想搭配高一物理尺度單元用上帝視角呈現，大家聯想到 1977 年經典科教影片 Powers of Ten，fong chang 老師貼出影片連結（youtube.com/watch?v=0fKBhvDjuy0）；有老師請講者再提供一次 PDF 提示詞、詢問如何建立多個 AI agent 的聊天室；小威老師補充這三套工具都有 CLI，但需付費訂閱、免費版無法使用；江長屹老師提到有 Mac 的話可以請 Codex 或 Claude 直接做成 AI 討論的桌面應用程式。",
+    "resource_type": [
+      "分享紀錄"
+    ],
+    "ai_tools": [
+      "AI Agent"
+    ],
+    "url": "https://drive.google.com/file/d/10NbyW69V86y1CQcGKzqeDIly47a706AZ/view",
+    "license_scope": "Google Drive 分享文字檔",
+    "privacy_note": "Meet 聊天室紀錄；引用時請保留講者與 PhAI 共學圈來源",
+    "source_event": "12/30 第三十一場分享",
+    "tags": [
+      "多 AI agent",
+      "AI連線實體",
+      "聊天室紀錄"
+    ]
   }
 ];
 
@@ -2336,5 +2404,13 @@ window.PHAI_SESSIONS = [
     "title": "GAS在課堂問答應用-以素養導向都卜勒為例",
     "speaker": "趙晉鴻",
     "resource_id": "PHAI-0055"
+  },
+  {
+    "no": 31,
+    "date": "2026-12-30",
+    "label": "12/30",
+    "title": "AI連線實體的工具應用",
+    "speaker": "蕭妤真",
+    "resource_id": "PHAI-0059"
   }
 ];
